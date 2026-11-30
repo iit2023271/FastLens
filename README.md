@@ -57,7 +57,7 @@ Normal visual search is slow: open a browser, upload a photo, wait, come back. F
 
 ## 🎬 Demo video
 
-<!-- DEMO_VIDEO_URL -->
+https://github.com/user-attachments/assets/045acd9a-21c2-4810-99d6-8483804e4d26
 
 Live camera, volume-press capture, upload, Lens results over the still-running camera, and the failure + Retry path. The video is a recreated walkthrough, not a phone screen recording. Also attached to the [v1.1 release](../../releases/tag/v1.1) if you want to download it.
 
