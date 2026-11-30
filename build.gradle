@@ -1,0 +1,17 @@
+// FastLens root build file.
+// Uses the buildscript classpath form (not the plugins DSL) because the
+// Gradle Plugin Portal's marker redirect does not resolve in this VM's
+// proxied environment; the AGP implementation comes straight from Google Maven.
+// (Dependency repos for app libraries live in settings.gradle, so no
+// allprojects repositories block here — it would clash with
+// dependencyResolutionManagement's FAIL_ON_PROJECT_REPOS mode.)
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.2.2'
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.22'
+    }
+}

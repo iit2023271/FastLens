@@ -1,0 +1,15 @@
+# Build output
+build/
+app/build/
+.gradle/
+*.apk
+*.aab
+
+# Signing — never commit keys or the properties file that holds passwords
+*.keystore
+gradle.properties
+local.properties
+
+# IDE
+.idea/
+*.iml
